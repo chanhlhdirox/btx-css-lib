@@ -1,0 +1,11 @@
+@import '../../../mixins/typography'
+@import './../../common'
+
+@mixin title-h5
+  @include btx-typography-defaults()
+  font-weight: 600
+  font-size: 20px
+  line-height: 28px
+
+.btx-title-h5
+  @include title-h5()

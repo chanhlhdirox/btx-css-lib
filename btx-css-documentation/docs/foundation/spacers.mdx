@@ -1,0 +1,63 @@
+---
+sidebar_position: 4
+---
+
+import { SpacersPresentation } from '@site/src/components/spacers-examples';
+
+# Spacers
+
+Spacers are used to create margins between elements on a page, but also to add margins within containers. When using spacers the content will define the height or width of the element and therefor not follow the multiplication of 4 rule as it’s size.
+Fixed width or height elements should however always be able to be divided by 4. However, fixed sizes should be used carefully to provide as much fluidity towards responsiveness as possible.
+
+<SpacersPresentation />
+
+## Margins
+We have built in helper classes for working with margins.
+
+:::note
+
+For **0.5** multiplier we have to use five-tenths.
+
+:::
+```html
+    <p class="up-margin-${multiplier}">
+        Adds (multiplier * base)px margin around the div element
+    </p>
+    <p class="up-margin-top-${multiplier}">
+        Adds (multiplier * base)px margin at the top of the div element
+    </p>
+    <p class="up-margin-right-${multiplier}">
+        Adds (multiplier * base)px margin at right of the div element
+    </p>
+    <p class="up-margin-bottom-${multiplier}">
+        Adds (multiplier * base)px margin at bottom of the div element
+    </p>
+    <p class="up-margin-left-${multiplier}">
+        Adds (multiplier * base)px margin at left of the div element
+    </p>
+```
+
+## Paddings
+:::note
+
+For **0.5** multiplier we have to use five-tenths.
+
+:::
+We have built in helper classes for working with paddings.
+```html
+    <p class="up-padding-${multiplier}">
+        Adds (multiplier * base)px padding around the div element
+    </p>
+    <p class="up-padding-top-${multiplier}">
+        Adds (multiplier * base)px padding at the top of the div element
+    </p>
+    <p class="up-padding-right-${multiplier}">
+        Adds (multiplier * base)px padding at right of the div element
+    </p>
+    <p class="up-padding-bottom-${multiplier}">
+        Adds (multiplier * base)px padding at bottom of the div element
+    </p>
+    <p class="up-padding-left-${multiplier}">
+        Adds (multiplier * base)px padding at left of the div element
+    </p>
+```

@@ -1,0 +1,36 @@
+@import "../../lib/mixins/typography"
+
+.btx-label
+  @include btx-typography-label-light()
+  color: var(--btx-neutral-800)
+  display: inline-flex
+  padding: 2px 8px
+  align-items: center
+  border-radius: 100px
+  border: none
+  background: none
+
+  &.btx-label-new
+    font-weight: 700
+    background-color: var(--btx-positive-800)
+    color: #FFFFFF
+
+  &.btx-label-updated
+    background-color: var(--btx-positive-900)
+    color: #FFFFFF
+
+  &.btx-label-error
+    background-color: var(--btx-danger-700)
+    color: #FFFFFF
+
+  &.btx-label-warning
+    background-color: var(--btx-warning-100)
+
+  &.btx-label-positive
+    background-color: var(--btx-success-100)
+
+  &.btx-label-generic
+    background-color: var(--btx-light-surface-200)
+
+  &.btx-label-neutral
+    background-color: var(--btx-neutral-100)

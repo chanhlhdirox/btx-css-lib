@@ -1,0 +1,61 @@
+/**
+ * Any CSS included here will be global. The classic template
+ * bundles Infima by default. Infima is a CSS framework designed to
+ * work well for content-centric websites.
+ */
+
+/* You can override the default Infima variables here. */
+@import url('https://fonts.googleapis.com/css2?family=Source+Sans+Pro:ital,wght@0,200;0,300;0,400;0,600;0,700;0,900;1,200;1,300;1,400;1,600;1,700;1,900&display=swap')
+@import "../lib"
+@import "../lib/foundation/colors"
+@import "../lib/foundation/btx-colors"
+
+\:root
+  --ifm-color-primary: var(--up-brand-1)
+  --ifm-color-primary-dark: var(--up-brand-1-700)
+  --ifm-color-primary-darker: #var(--up-brand-1-800)
+  --ifm-color-primary-darkest: var(--up-brand-1-900)
+  --ifm-color-primary-light: var(--up-brand-1-600)
+  --ifm-color-primary-lighter: var(--up-brand-1-500)
+  --ifm-color-primary-lightest: var(--up-brand-1-400)
+  --ifm-code-font-size: 95%
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1)
+
+/* For readability concerns, you should choose a lighter palette in dark mode. */
+[data-theme='dark']
+  --ifm-color-primary: var(--up-brand-1-500)
+  --ifm-color-primary-dark: var(--up-brand-1-600)
+  --ifm-color-primary-darker: var(--up-brand-1-700)
+  --ifm-color-primary-darkest: var(--up-brand-1-800)
+  --ifm-color-primary-light: var(--up-brand-1-400)
+  --ifm-color-primary-lighter: var(--up-brand-1-300)
+  --ifm-color-primary-lightest: var(--up-brand-1-200)
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3)
+
+.navbar
+  background-color: var(--up-bgDark)
+
+.navbar__title
+  color: white
+
+.navbar__item.navbar__link
+  color: var(--up-navLink)
+  &.navbar__link--active
+    color: var(--up-navLinkActive)
+
+.component-presenter
+  width: 100%
+  padding: 16px
+  border: 1px dashed #7B61FF
+  border-radius: 5px
+  margin-bottom: 16px
+  background-color: #FFFFFF
+
+.overlay-presenter
+  background: var(--up-brand-2)
+  transition: opacity 400ms cubic-bezier(0.25, 0.8, 0.25, 1)
+  padding: 32px
+  display: flex
+  justify-content: center
+  align-items: center
+  margin-bottom: 16px

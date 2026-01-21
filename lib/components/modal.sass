@@ -1,0 +1,222 @@
+@import "./../mixins/typography"
+@import "./../foundation/titles"
+@import "./../foundation/paragraphs"
+@import "./../foundation/paragraphs/btx-paragraphs"
+
+$cdk-z-index-overlay-container: 1102
+
+.up-modal
+  display: block
+  width: 640px
+  overflow: auto
+
+.up-modal-small
+  width: 480px
+
+.up-modal-medium
+  width: 640px
+
+.up-modal-large
+  width: 840px
+
+.up-full-screen-modal
+  display: block
+  width: 100%
+  height: 100%
+  overflow: auto
+
+  .up-modal-content
+    height: 100%
+    padding: 0
+    display: flex
+    flex-direction: column
+    max-width: none
+    .up-modal-close-icon
+      top: 47px
+      right: 47px
+  .up-modal-title
+    padding: 33px 48px
+    border-bottom: 1px solid var(--up-neutral-400)
+  .up-modal-body
+    padding: 12px 48px
+    flex: 1
+    overflow: auto
+  .up-modal-actions
+    margin-top: 0
+    padding: 16px 48px
+    border-top: 1px solid var(--up-neutral-400)
+
+.up-modal-backdrop
+  position: absolute
+  top: 0
+  bottom: 0
+  left: 0
+  right: 0
+  z-index: $cdk-z-index-overlay-container
+  pointer-events: auto
+  transition: opacity 400ms cubic-bezier(0.25, 0.8, 0.25, 1)
+  opacity: 0
+  &.cdk-overlay-backdrop-showing
+    background: var(--up-brand-2)
+    opacity: 0.8
+
+.up-modal-backdrop-centered
+  @extend .up-modal-backdrop
+  display: flex
+  justify-content: center
+  align-items: center
+  opacity: 1
+  background: var(--up-modalBackdropBg)
+
+.up-modal-panel
+  position: absolute
+  box-sizing: border-box
+  max-width: 100%
+  max-height: 100%
+  display: flex
+  flex: 1
+  flex-direction: column
+  align-items: center
+  justify-content: center
+  pointer-events: none !important
+  overflow: hidden
+  z-index: $cdk-z-index-overlay-container + 1
+
+  *
+    pointer-events: all
+
+.up-modal-content
+  @include up-typography-defaults
+  display: block
+  background-color: var(--up-white)
+  padding: 48px
+  overflow: auto
+  position: relative
+  .up-modal-close-icon, .up-modal-dismiss
+    position: absolute
+    top: 62px
+    right: 54px
+    cursor: pointer
+    &.up-modal-close-icon--missing-title
+      top: 48px
+  .up-modal-dismiss
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' %3E%3Cpath stroke='%233D3696' stroke-width='2' stroke-linecap='round' d='M7 7L17 17M17 7L7 17'%3E%3C/path%3E%3Cpath%3E%3C/path%3E%3C/svg%3E")
+    width: 24px
+    height: 24px
+    padding: 0
+    margin: 0
+    border: none
+    background-color: transparent
+
+.up-modal-title
+  @include up-title-XL
+  color: var(--up-brand-1)
+  padding-bottom: 16px
+  &.up-modal-title--cancelable
+    padding-right: 20px
+
+.up-modal-body
+  @include up-paragraph-base
+  font-weight: normal
+  color: var(--up-neutral-900)
+
+  &.up-modal-body--cancelable
+    padding-right: 20px
+
+.up-modal-actions
+  display: flex
+  justify-content: flex-end
+  margin-top: 48px
+
+  button
+    margin-left: 24px
+
+
+.btx-modal
+  display: block
+  width: 640px
+  overflow: auto
+  box-shadow: 0 4px 4px rgba(0, 0, 0, 0.15), 0 0 4px rgba(0, 0, 0, 0.15)
+  border-radius: 4px
+
+  .btx-modal-dismiss
+    position: absolute
+    top: 56px
+    right: 54px
+    cursor: pointer
+
+.btx-modal-small
+  width: 480px
+
+.btx-modal-medium
+  width: 640px
+
+.btx-modal-large
+  width: 840px
+
+.btx-full-screen-modal
+  display: block
+  width: 100%
+  height: 100%
+  overflow: auto
+  box-shadow: none
+  border-radius: 0
+
+  .btx-modal-content
+    height: 100%
+    padding: 0
+    display: flex
+    flex-direction: column
+    max-width: none
+
+    .btx-modal-dismiss
+      top: 40px
+
+  .btx-modal-title
+    padding: 33px 48px
+    border-bottom: 1px solid var(--up-neutral-400)
+
+  .btx-modal-body
+    padding: 12px 48px
+    flex: 1
+    overflow: auto
+
+  .btx-modal-actions
+    margin-top: 0
+    padding: 16px 48px
+    border-top: 1px solid var(--up-neutral-400)
+
+.btx-modal-content
+  @include up-typography-defaults
+  display: block
+  background-color: var(--up-white)
+  padding: 48px
+  overflow: auto
+  position: relative
+
+  .btx-modal-dismiss
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' %3E%3Cpath stroke='%233D3696' stroke-width='2' stroke-linecap='round' d='M7 7L17 17M17 7L7 17'%3E%3C/path%3E%3Cpath%3E%3C/path%3E%3C/svg%3E")
+    width: 24px
+    height: 24px
+    padding: 0
+    margin: 0
+    border: none
+    background-color: transparent
+
+.btx-modal-title
+  @include up-title-XL
+  color: var(--up-brand-1)
+  padding-bottom: 16px
+
+.btx-modal-body
+  @include btx-paragraph-L
+  font-weight: normal
+  color: var(--up-neutral-900)
+
+.btx-modal-actions
+  display: flex
+  justify-content: flex-end
+  margin-top: 48px
+
+  button
+    margin-left: 24px

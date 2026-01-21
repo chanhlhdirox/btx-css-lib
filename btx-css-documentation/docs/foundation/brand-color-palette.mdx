@@ -1,0 +1,112 @@
+---
+sidebar_position: 1
+---
+
+import { BrandColorPalette } from '@site/src/components/brand-color-palette';
+const accents = [
+    { name: 'Brand1', variable: '--up-brand-1' },
+    { name: 'Brand2', variable: '--up-brand-2' },
+    { name: 'Brand3', variable: '--up-brand-3' }
+];
+const variants = [
+    { name: 'Brand1-900', variable: '--up-brand-1-900' },
+    { name: 'Brand1-800', variable: '--up-brand-1-800' },
+    { name: 'Brand1-800', variable: '--up-brand-1-800' },
+    { name: 'Brand1-700', variable: '--up-brand-1-700' },
+    { name: 'Brand1-600', variable: '--up-brand-1-600' },
+    { name: 'Brand1-500', variable: '--up-brand-1-500' },
+    { name: 'Brand1-400', variable: '--up-brand-1-400' },
+    { name: 'Brand1-300', variable: '--up-brand-1-300' },
+    { name: 'Brand1-200', variable: '--up-brand-1-200' },
+    { name: 'Brand1-100', variable: '--up-brand-1-100' },
+    { name: 'Brand1-50', variable: '--up-brand-1-50' },
+    { name: 'Brand3-900', variable: '--up-brand-3-900' },
+    { name: 'Brand3-800', variable: '--up-brand-3-800' },
+    { name: 'Brand3-800', variable: '--up-brand-3-800' },
+    { name: 'Brand3-700', variable: '--up-brand-3-700' },
+    { name: 'Brand3-600', variable: '--up-brand-3-600' },
+    { name: 'Brand3-500', variable: '--up-brand-3-500' },
+    { name: 'Brand3-400', variable: '--up-brand-3-400' },
+    { name: 'Brand3-300', variable: '--up-brand-3-300' },
+    { name: 'Brand3-200', variable: '--up-brand-3-200' },
+    { name: 'Brand3-100', variable: '--up-brand-3-100' },
+    { name: 'Brand3-50', variable: '--up-brand-3-50' }
+];
+const neutral =[
+    { name: 'Neutral-900', variable: '--up-neutral-900' },
+    { name: 'Neutral-800', variable: '--up-neutral-800' },
+    { name: 'Neutral-800', variable: '--up-neutral-800' },
+    { name: 'Neutral-700', variable: '--up-neutral-700' },
+    { name: 'Neutral-600', variable: '--up-neutral-600' },
+    { name: 'Neutral-500', variable: '--up-neutral-500' },
+    { name: 'Neutral-400', variable: '--up-neutral-400' },
+    { name: 'Neutral-300', variable: '--up-neutral-300' },
+    { name: 'Neutral-200', variable: '--up-neutral-200' },
+    { name: 'Neutral-100', variable: '--up-neutral-100' },
+    { name: 'Neutral-50', variable: '--up-neutral-50' }
+]
+const positive =[
+    { name: 'Positive-900', variable: '--up-positive-900' },
+    { name: 'Positive-800', variable: '--up-positive-800' },
+    { name: 'Positive-800', variable: '--up-positive-800' },
+    { name: 'Positive-700', variable: '--up-positive-700' },
+    { name: 'Positive-600', variable: '--up-positive-600' },
+    { name: 'Positive-500', variable: '--up-positive-500' },
+    { name: 'Positive-400', variable: '--up-positive-400' },
+    { name: 'Positive-300', variable: '--up-positive-300' },
+    { name: 'Positive-200', variable: '--up-positive-200' },
+    { name: 'Positive-100', variable: '--up-positive-100' },
+    { name: 'Positive-50', variable: '--up-positive-50' }
+]
+const warning =[
+    { name: 'Warning-900', variable: '--up-warning-900' },
+    { name: 'Warning-800', variable: '--up-warning-800' },
+    { name: 'Warning-800', variable: '--up-warning-800' },
+    { name: 'Warning-700', variable: '--up-warning-700' },
+    { name: 'Warning-600', variable: '--up-warning-600' },
+    { name: 'Warning-500', variable: '--up-warning-500' },
+    { name: 'Warning-400', variable: '--up-warning-400' },
+    { name: 'Warning-300', variable: '--up-warning-300' },
+    { name: 'Warning-200', variable: '--up-warning-200' },
+    { name: 'Warning-100', variable: '--up-warning-100' },
+    { name: 'Warning-50', variable: '--up-warning-50' }
+]
+const negative =[
+    { name: 'Negative-900', variable: '--up-negative-900' },
+    { name: 'Negative-800', variable: '--up-negative-800' },
+    { name: 'Negative-800', variable: '--up-negative-800' },
+    { name: 'Negative-700', variable: '--up-negative-700' },
+    { name: 'Negative-600', variable: '--up-negative-600' },
+    { name: 'Negative-500', variable: '--up-negative-500' },
+    { name: 'Negative-400', variable: '--up-negative-400' },
+    { name: 'Negative-300', variable: '--up-negative-300' },
+    { name: 'Negative-200', variable: '--up-negative-200' },
+    { name: 'Negative-100', variable: '--up-negative-100' },
+    { name: 'Negative-50', variable: '--up-negative-50' }
+]
+
+# Brand Color Palette
+
+## Accents
+<BrandColorPalette colors={accents}/>
+
+## Variants
+Lighter/darker shades of the accent colors used throughout the  UI to get a consistent look & feel.
+
+<BrandColorPalette colors={variants}/>
+
+## Neutral
+
+<BrandColorPalette colors={neutral}/>
+
+## Positive
+
+<BrandColorPalette colors={positive}/>
+
+## Warning
+
+<BrandColorPalette colors={warning}/>
+
+## Negative
+
+<BrandColorPalette colors={negative}/>

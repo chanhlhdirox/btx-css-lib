@@ -1,0 +1,472 @@
+@import "./../foundation/paragraphs/paragraph-S"
+@import "./../foundation/paragraphs/paragraph-XXS"
+@import "./../foundation/paragraphs/btx-paragraphs/paragraph-S"
+@import "./../foundation/titles/title-XS"
+@import "./../foundation/titles/title-XXS"
+
+.up-table
+  border: 1px solid var(--up-neutral-400)
+
+  &.up-table-display-density-relaxed
+    .up-table-body .up-table-row
+      height: 57px
+      .up-table-td
+        height: 57px
+        padding-top: 16px
+        padding-bottom: 17px
+  &.up-table-display-density-regular
+    .up-table-body .up-table-row
+      height: 49px
+      .up-table-td
+        height: 49px
+        padding-top: 12px
+        padding-bottom: 13px
+  &.up-table-display-density-condensed
+    .up-table-body .up-table-row
+      height: 41px
+      .up-table-td
+        height: 41px
+        padding-top: 8px
+        padding-bottom: 9px
+
+  .up-table-options, .up-table-filters
+    width: 100%
+    height: 50px
+    box-sizing: border-box
+    background: var(--up-white)
+    border-bottom: 2px solid var(--up-neutral-400)
+    display: flex
+    align-items: center
+    .up-table-action, .up-table-action
+      button
+        padding-right: 0
+        display: flex
+        justify-content: center
+        outline: none
+        &:focus, &:active
+          outline: none
+        i
+          width: 16px
+          height: 16px
+          margin-right: 9px
+          & > div
+            display: inline-flex
+            width: 16px
+            height: 16px
+  .up-table-options
+    padding: 0 16px 0 0
+  .up-table-filters
+    padding: 0 16px
+    .label
+      @include up-paragraph-S
+      font-weight: 600
+      line-height: 21px
+      color: var(--up-brand-1-800)
+    .filters
+      flex: 1
+      padding: 0 16px
+      .up-tag
+        margin-left: 8px
+  .up-table-custom-actions
+    display: flex
+    flex: 2
+  .up-table-default-options
+    display: flex
+    flex-flow: row-reverse
+    flex: 1
+    align-items: center
+    .up-table-options-separator
+      width: 1px
+      height: 16px
+      background: var(--up-neutral-500)
+      margin-left: 20px
+      margin-right: 18px
+    .up-table-mode-selection
+      display: inline-flex
+      flex-direction: row
+      height: 16px
+      align-items: center
+      i
+        display: block
+        margin-right: 16px
+        &:last-of-type
+          margin-right: 0
+        &.active
+          & > div[style]
+            color: var(--up-neutral-900)!important
+        & > div[style]
+          height: 16px
+          width: 16px
+          cursor: pointer
+          color: var(--up-neutral-400)!important
+    .table-options-action
+      float: right
+      button
+        color: var(--up-neutral-900)
+        i div[style]
+          color: var(--up-neutral-700) !important
+  .up-table-row
+    display: flex
+    flex-direction: row
+    align-items: stretch
+    align-content: stretch
+    width: 100%
+    box-sizing: border-box
+    flex-wrap: wrap
+  .up-table-head, .up-table-body
+    .up-table-row
+      align-items: center
+      align-content: stretch
+      height: 50px
+      box-sizing: border-box
+      .up-table-th, .up-table-td
+        padding-left: 20px
+        white-space: nowrap
+        text-overflow: ellipsis
+        overflow: hidden
+        align-items: center
+        flex-grow: 1
+        flex-shrink: 0
+        flex-basis: 0
+        max-width: 100%
+        min-width: 30px
+        &.up-table-checkbox
+          max-width: 36px
+          overflow: hidden
+          text-overflow: unset
+      .up-table-th.up-table-checkbox
+        height: 18px
+      .up-table-td.up-table-checkbox
+        display: flex
+        align-items: center
+      .up-table-th.up-table-th--with-sort
+        cursor: pointer
+      .up-table-td
+        &.table-align-right
+          text-align: right
+          justify-content: right
+      .up-table-th
+        display: flex
+        &.table-align-right
+          justify-content: flex-end
+        i svg, i, i div
+          height: 16px
+          width: 16px
+          cursor: pointer
+          &.sort-icon
+            margin-right: 8px
+          &.filter-icon
+            margin-left: 8px
+          &.sort-icon, &.filter-icon
+            display: inline-flex
+            & > div
+              display: inline-flex
+        .up-table-th-label
+          white-space: nowrap
+          overflow-x: hidden
+          text-overflow: ellipsis
+        &.has-prefix-icon, &.has-suffix-icon
+          .up-table-th-label
+            max-width: calc(100% - 38px)!important
+        &.has-prefix-icon.has-suffix-icon
+          .up-table-th-label
+            max-width: calc(100% - 60px) !important
+        .up-table-th-sub-label
+          @include up-paragraph-XXS
+          font-style: normal
+          font-weight: 600
+          color: var(--up-neutral-700)
+          text-transform: none
+          margin-left: 2px
+  .up-table-head
+    background: var(--up-white)
+    border-bottom: 2px solid var(--up-neutral-400)
+    .up-table-th
+      @include up-title-XXS
+      text-transform: uppercase
+  .up-table-sub-head
+    background: var(--up-white)
+  .up-table-body
+    max-height: 500px
+    overflow-y: auto
+    background: var(--up-white)
+    .up-table-row
+      border-bottom: 1px solid var(--up-neutral-400)
+      &.selected
+        background: var(--up-neutral-100)
+      &:hover
+        background: var(--up-brand-1-50)
+      &:last-of-type
+        border-bottom: none
+      .up-table-td
+        @include up-paragraph-S
+        display: flex
+        color: var(--up-neutral-900)
+        font-weight: normal
+        height: 24px
+        line-height: 24px
+        box-sizing: border-box
+        & > div, & > span
+          white-space: nowrap
+          text-overflow: ellipsis
+          overflow-x: hidden
+
+/*
+ Will change the colors values and typography
+ when the new colors and typography
+ are finalised and implemented in the Design System
+ */
+
+.btx-table
+  border-radius: 8px 8px 0 0
+  overflow: hidden
+  border: 1px solid var(--btx-light-neutral-300)
+  .btx-table-options
+    width: 100%
+    box-sizing: border-box
+    background: var(--up-white)
+    border-bottom: 2px solid var(--btx-neutral-400)
+    display: flex
+    align-items: center
+    border-bottom: 1px solid var(--btx-light-neutral-300)
+    height: 60px
+    padding: 0 16px
+
+    .btx-table-counters-container
+      padding-right: 16px
+
+  .btx-table-row
+    display: flex
+    flex-direction: row
+    align-items: stretch
+    align-content: stretch
+    width: 100%
+    box-sizing: border-box
+    flex-wrap: wrap
+    height: 48px!important
+
+  .btx-table-head
+    @extend .up-table-head
+    background-color: var(--btx-light-surface-50) !important
+    border-bottom: 0
+    .up-table-th
+      @include up-title-XXS
+
+  .btx-table-body
+    max-height: 500px
+    overflow-y: auto
+    background: var(--up-white)
+    .btx-table-row
+      &[aria-selected="true"], &:hover, &.btx-table-row-hovered
+        background: var(--btx-light-surface-100)
+      &:last-of-type
+        border-bottom: none
+      .btx-table-td
+        @include btx-paragraph-S
+        display: flex
+        color: var(--btx-neutral-900)
+        font-weight: normal
+        height: 24px
+        line-height: 24px
+        box-sizing: border-box
+        & > div, & > span
+          white-space: nowrap
+          text-overflow: ellipsis
+          overflow-x: hidden
+
+  .btx-table-head, .btx-table-body
+    .btx-table-row
+      align-items: center
+      align-content: stretch
+      height: 50px
+      box-sizing: border-box
+      border-bottom: 1px solid var(--btx-light-neutral-300)
+      .btx-table-th, .btx-table-td
+        padding-left: 16px
+        white-space: nowrap
+        text-overflow: ellipsis
+        overflow: hidden
+        align-items: center
+        flex-grow: 1
+        flex-shrink: 0
+        flex-basis: 0
+        max-width: 100%
+        min-width: 30px
+        height: 48px
+      .btx-table-th-label
+        color: var(--btx-neutral-900)
+        text-transform: uppercase
+
+        /* Body small
+        font-family: 'Source Sans Pro'
+        font-style: normal
+        font-weight: 700
+        font-size: 12px
+        line-height: 20px
+
+  .btx-table-delimiter
+    height: 24px
+    width: 1px
+    background: var(--btx-light-neutral-300)
+
+  .btx-table-row
+    @extend .up-table-row
+
+  .btx-table-th
+    display: flex
+    cursor: auto
+    &.sorting-enabled
+      cursor: pointer
+      .btx-table-th-label
+        cursor: pointer
+    .sort-icon
+      margin-left: 8px
+    i svg, i, i div
+      height: 16px
+      width: 16px
+      cursor: pointer
+      &.sort-icon
+        margin-right: 8px
+      &.filter-icon
+        margin-left: 8px
+      &.sort-icon, &.filter-icon
+        display: inline-flex
+        & > div
+          display: inline-flex
+      .up-table-th-label
+        white-space: nowrap
+        overflow-x: hidden
+        text-overflow: ellipsis
+
+      .btx-table-th-sub-label
+        @include btx-paragraph-S
+        font-style: normal
+        font-weight: 600
+        color: var(--btx-neutral-700)
+        text-transform: none
+        margin-left: 2px
+
+.btx-table--controlled
+  width: 100%
+  .btx-table-body
+    max-height: unset
+    overflow-y: unset
+  .btx-table-head
+    position: sticky
+    top: 0
+    z-index: 2
+  .btx-table-body, .btx-table-head
+    width: fit-content
+  .btx-table-row
+    width: fit-content
+    flex-wrap: nowrap
+  .btx-table-body
+    overflow-y: unset
+  .btx-table-td
+    max-width: unset
+    flex-basis: auto!important
+  .btx-table-th
+    position: relative
+    max-width: unset
+    flex-basis: auto!important
+    &.dragging-enable
+      cursor: grab
+    &.is-dragging
+      opacity: 0.5
+      cursor: grabbing
+
+    .resizer-container
+      position: absolute
+      right: 0
+      top: 0
+      cursor: col-resize
+      user-select: none
+      width: 8px
+      height: 48px
+      display: flex
+      align-items: center
+      justify-content: center
+
+  .btx-table-container
+    display: flex
+    overflow: auto
+    max-width: 100%
+    .btx-left-table-container, .btx-center-table-container
+      overflow-x: auto
+    .btx-left-table-container
+      overflow-y: hidden
+
+    &:has(.btx-left-table-container)
+      .btx-left-table-container, .btx-center-table-container
+        overflow-x: scroll
+
+    .btx-left-table-container
+      position: relative
+      &:after
+        content: " "
+        position: absolute
+        right: 0
+        top: 0
+        bottom: 0
+        height: 100%
+        width: 1px
+        background: var(--btx-light-neutral-300)
+
+  .btx-table-options
+    display: flex
+    .btx-table-actions
+      flex: 1
+    .btn-table-configuration
+      .btx-table-options-trigger
+        display: flex
+        align-items: center
+        justify-content: center
+        color: var(--btx-neutral-700)
+        font-weight: 400
+        padding-right: 0
+        svg
+          color: var(--up-brand-1-800)
+
+      .up-floating-card
+        z-index: 999
+      .column-container
+        display: flex
+        flex-direction: row
+        align-items: center
+        justify-content: space-between
+        min-height: 30px
+        .column-actions-container
+          display: flex
+        &.column-container-dragging
+          opacity: 0.7
+        .up-form-field-container
+          flex: 1
+        .column-move
+          height: 20px
+          padding-left: 16px
+          cursor: grab
+          padding-right: 8px
+          display: flex
+          align-items: center
+          justify-content: center
+          &.disabled
+            opacity: 0.5
+            cursor: not-allowed
+        .column-pinning
+          display: none
+          padding: 0
+          margin: 0
+          width: 20px
+          height: 20px
+          text-decoration: none
+          border: none
+          background: none
+          &.active
+            display: block
+        &:hover
+          .column-pinning
+            display: block
+  .btx-floating-panel
+    width: 280px
+    max-height: 500px
+    overflow: auto

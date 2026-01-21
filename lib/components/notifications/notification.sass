@@ -1,0 +1,175 @@
+@import "./../../foundation/paragraphs/paragraph-S"
+
+.notification-progress-bar-container
+  height: 3px
+  width: 100%
+
+.up-progress-bar-placeholder
+  height: 3px
+  width: 100%
+  background: transparent
+
+  &.up-progress-bar-placeholder
+    background-color: var(--up-brand-1-50)!important
+
+  &.up-progress-bar-placeholder
+    background-color: var(--up-warning-50)!important
+
+  &.up-progress-bar-placeholder
+    background-color: var(--up-negative-50)!important
+
+  &.up-progress-bar-placeholder
+    background-color: var(--up-positive-50)!important
+
+.up-notification-opaque
+  background: none
+
+.up-notification-info
+  background-color: var(--up-brand-1-50)
+
+.up-notification-warning
+  background-color: var(--up-warning-50)
+
+.up-notification-error
+  background-color: var(--up-negative-50)
+
+.up-notification-success
+  background-color: var(--up-positive-50)
+
+.up-notification-container
+  display: flex
+  flex-direction: column
+
+  .up-notification-info-icon,
+  .up-notification-warning-icon,
+  .up-notification-error-icon,
+  .up-notification-success-icon
+    margin-top: 2px
+    width: 16px
+    height: 16px
+  .up-notification-info-icon
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16' %3E%3Cpath fill='currentColor' fill-rule='evenodd' stroke-linecap='round' d='M8 1.75a6.25 6.25 0 100 12.5 6.25 6.25 0 000-12.5zM.25 8a7.75 7.75 0 1115.5 0A7.75 7.75 0 01.25 8zM8 7.25a.75.75 0 01.75.75v3a.75.75 0 01-1.5 0V8A.75.75 0 018 7.25zM8.75 5a.75.75 0 00-1.5 0v.02a.75.75 0 001.5 0V5z' clip-rule='evenodd'%3E%3C/path%3E%3Cpath%3E%3C/path%3E%3C/svg%3E")
+  .up-notification-warning-icon
+    width: 18px
+    height: 16px
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 22 19' %3E%3Cpath fill='currentColor' fill-rule='evenodd' d='M9.252 1.088c.762-1.372 2.735-1.372 3.497 0l8.3 14.94c.74 1.334-.223 2.972-1.748 2.972H2.7C1.175 19 .21 17.362.952 16.029l8.3-14.941zM11 2.059L2.7 17h16.6L11 2.06zM11 6a1 1 0 011 1v4.5a1 1 0 01-2 0V7a1 1 0 011-1zm1 9a1 1 0 10-2 0v.02a1 1 0 002 0V15z' clip-rule='evenodd'%3E%3C/path%3E%3Cpath%3E%3C/path%3E%3C/svg%3E")
+  .up-notification-error-icon
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 16 16' %3E%3Cpath fill='currentColor' fill-rule='evenodd' d='M1.553 8.596a1.333 1.333 0 010-1.192l2.333-4.667A1.333 1.333 0 015.08 2h5.842c.505 0 .967.285 1.193.737l2.333 4.667c.188.375.188.817 0 1.192l-2.333 4.667A1.333 1.333 0 0110.92 14H5.08c-.505 0-.967-.285-1.193-.737L1.553 8.596zm3.526-5.263L2.745 8l2.334 4.667h5.842L13.255 8 10.92 3.333H5.08zm.45 2.196c.26-.26.682-.26.942 0L8 7.057 9.529 5.53a.667.667 0 01.942.942L8.943 8l1.528 1.529a.667.667 0 01-.942.942L8 8.943 6.471 10.47a.667.667 0 11-.942-.942L7.057 8 5.53 6.471a.667.667 0 010-.942z' clip-rule='evenodd'%3E%3C/path%3E%3Cpath%3E%3C/path%3E%3C/svg%3E")
+  .up-notification-success-icon
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' %3E%3Cpath fill='currentColor' fill-rule='evenodd' d='M1.602 7.887a6.4 6.4 0 019.433-5.524.8.8 0 10.758-1.41A7.994 7.994 0 008.141 0C3.723-.074.078 3.441 0 7.86c-.074 4.417 3.441 8.062 7.86 8.14 4.417.074 8.062-3.441 8.14-7.86a7.971 7.971 0 00-.09-1.335.797.797 0 00-.91-.672.805.805 0 00-.672.91 6.4 6.4 0 11-12.727.844zm12.562-3.32a.802.802 0 000-1.133.797.797 0 00-1.129 0L7.2 9.27 5.367 7.434a.802.802 0 00-1.133 1.132l2.399 2.399a.802.802 0 001.133 0zm0 0'%3E%3C/path%3E%3Cpath%3E%3C/path%3E%3C/svg%3E")
+
+  .up-notification-main-content-container
+    display: flex
+    position: relative
+    align-items: baseline
+    flex-wrap: wrap
+    flex-basis: 100%
+    justify-content: space-between
+
+    .up-notification-content-column-1, .up-notification-content-column-2
+      display: flex
+
+    .up-notification-content-column-1
+      flex-direction: column
+      &.basis
+        flex-basis: 100%
+
+    .up-notification-content-column-2
+      button
+        margin-left: 10px
+
+  .up-notification-main-content-container
+    .up-notification-content-column-1
+      justify-content: center
+
+    .up-notification-content-column-2
+      justify-content: left
+      align-items: center
+
+  p
+    word-break: break-word
+    @include up-paragraph-S()
+
+  p.up-notification-text-info
+    color: var(--up-brand-2)
+
+  p.up-notification-text-warning
+    color: var(--up-warning-900)
+
+  p.up-notification-text-error
+    color: var(--up-negative-900)
+
+  p.up-notification-text-success
+    color: var(--up-positive-900)
+
+  .up-notification-header
+    display: flex
+    position: relative
+    align-items: flex-start
+    background-color: transparent
+
+    .up-notification-text-container
+      margin-left: 10px
+      margin-right: 16px
+      word-break: break-word
+      min-width: 85%
+
+    .up-notification-icon-container > span
+      position: relative
+      top: 2px
+
+  .up-notification-footer
+    .up-cb-label
+      font-size: 14px
+
+  &.up-notification-inline
+    width: 640px
+    padding: 12px 16px
+    position: relative
+
+  &.up-notification-floating
+    width: 100%
+    padding: 16px 24px
+
+    .up-notification-icon-container > span
+      top: 1px
+
+.up-notification-content-column-3
+  .up-notification-close-icon-container
+    cursor: pointer
+    .up-notification-dismiss
+      width: 16px
+      height: 16px
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' %3E%3Cpath stroke='currentColor' stroke-linecap='round' stroke-width='2' d='M7 7l10 10m0-10L7 17'%3E%3C/path%3E%3Cpath%3E%3C/path%3E%3C/svg%3E")
+  .up-notification-close-icon-container > span
+    position: relative
+    top: 2px
+
+.flex-container
+  display: flex
+  align-items: baseline
+
+@keyframes notification-progress
+  0%
+    width: 0
+
+  100%
+    width: 100%
+
+@keyframes notification-slide-in
+  0%
+    opacity: 0
+    transform: translateX(100%)
+
+  100%
+    opacity: 1
+    transform: translateX(0)
+
+@keyframes notification-slide-out
+  0%
+    opacity: 1
+    transform: translateX(0)
+
+  100%
+    opacity: 0
+    transform: translateX(100%)

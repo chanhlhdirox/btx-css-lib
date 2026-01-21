@@ -1,0 +1,50 @@
+@import "../foundation/titles/title-L"
+
+.up-page-header
+  display: flex
+
+  .up-header-container
+    display: flex
+    width: 100%
+    align-items: center
+    flex-direction: row
+    justify-content: space-between
+    background-color: var(--up-white)
+    padding-top: calc(4*var(--up-spacing-base-unit))
+    padding-bottom: calc(4*var(--up-spacing-base-unit))
+
+    .up-header-page-title
+      display: flex
+      align-items: center
+
+    .up-header-page-title
+      .up-header-page-title-content
+        @include up-title-L()
+        color: var(--up-brand-1)
+      p
+        color: var(--up-brand-1)
+
+  .up-page-header-icons-container
+    border-left: 1px solid var(--up-neutral-400)
+    display: flex
+    justify-content: center
+    align-items: center
+
+.up-header-previous-page
+  display: flex
+  flex-direction: row
+  cursor: pointer
+  align-items: center
+  padding-right: calc(4*var(--up-spacing-base-unit))
+  padding-bottom: calc(1*var(--up-spacing-base-unit))
+
+  .up-header-back-icon-container
+    position: relative
+    top: 2px
+    width: 24px
+    height: 24px
+    color: var(--up-brand-1)
+
+    .up-header-back-icon
+      display: inline-flex
+      cursor: pointer

@@ -1,0 +1,24 @@
+@import "./../mixins/typography"
+
+.up-floating-card
+  @include up-typography-defaults()
+  box-shadow: 0 8px 16px rgba(49, 43, 120, 0.08), 0 4px 8px rgba(49, 43, 120, 0.12), 0 2px 4px rgba(49, 43, 120, 0.16)
+  background: white
+  padding: calc(6*var(--up-spacing-base-unit))
+
+.btx-floating-card
+  @include up-typography-defaults()
+  box-shadow: 0 2px 2px rgba(0, 0, 0, 0.08), 0 0 2px rgba(0, 0, 0, 0.08)
+  border-radius: 4px
+  background: white
+  padding: calc(6*var(--up-spacing-base-unit))
+  z-index: 3
+
+  .btx-action-bar-action
+    padding: calc(2*var(--up-spacing-base-unit)) calc(6*var(--up-spacing-base-unit))
+    font-size: 14px
+    font-weight: 400
+
+    &:hover
+      background: #F1F6FF
+      color: var(--btx-primary)

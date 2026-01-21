@@ -1,0 +1,119 @@
+@import "./../foundation/paragraphs/paragraph-XXS"
+@import "./../foundation/paragraphs/paragraph-S"
+@import "./../foundation/paragraphs/btx-paragraphs/paragraph-S"
+
+.up-avatar-user-default,
+.up-avatar-company-icon-container,
+.up-avatar-company-container,
+.up-avatar-dark-mode,
+.btx-avatar-user-default,
+.btx-avatar-company-icon-container,
+.btx-avatar-company-container,
+.btx-avatar-dark-mode
+  display: flex
+  justify-content: center
+  align-items: center
+  -webkit-user-select: none
+  -moz-user-select: none
+  -ms-user-select: none
+  user-select: none
+
+.up-avatar-user-default,
+.up-avatar-company-icon-container,
+.up-avatar-company-container,
+.up-avatar-dark-mode
+  background-color: var(--up-brand-1-50)
+
+.up-avatar-user-default,
+.btx-avatar-user-default
+  border-radius: 50px
+  background-size: cover
+  background-position: center
+  border-width: 1px
+  border-style: solid
+
+.up-avatar-user-default
+  width: 32px
+  height: 32px
+  border-color: var(--up-brand-1-100)
+
+  p
+    @include up-paragraph-S()
+    color: var(--up-brand-1-700)
+
+.btx-avatar-user-default
+  width: 36px
+  height: 36px
+  background-color: #FFFFFF
+  color: var(--btx-neutral-800)
+  border-color: var(--btx-surface-50)
+
+  p
+    @include btx-paragraph-S()
+    color: var(--btx-surface-900)
+
+
+.up-avatar-dark-mode
+  @extend .up-avatar-user-default
+  background-color: var(--up-brand-1-700)
+  border-color: var(--up-brand-1-400)
+
+  p
+    color: var(--up-white) !important
+    font-weight: 600
+
+.btx-avatar-dark-mode
+  @extend .btx-avatar-user-default
+  background-color: var(--btx-primary-600)
+  border-color: var(--btx-primary-100)
+
+  p
+    color: #FFF !important
+    font-weight: 600
+
+.up-avatar-user-small
+  @extend .up-avatar-user-default
+  background-size: cover
+  background-position: center
+
+  p
+    @include up-paragraph-XXS()
+
+.btx-avatar-user-small
+  @extend .btx-avatar-user-default
+  background-size: cover
+  background-position: center
+
+  p
+    @include up-paragraph-XXS()
+
+.up-avatar-user-small,
+.up-avatar-company-icon,
+.btx-avatar-user-small,
+.btx-avatar-company-icon
+  width: 24px
+  height: 24px
+
+.up-avatar-user-large
+  @extend .up-avatar-user-default
+  background-size: cover
+  background-position: center
+  width: 48px
+  height: 48px
+
+.btx-avatar-user-large
+  @extend .btx-avatar-user-default
+  background-size: cover
+  background-position: center
+  width: 48px
+  height: 48px
+
+.up-avatar-company-icon-container,
+.up-avatar-company-container,
+.btx-avatar-company-icon-container,
+.btx-avatar-company-container
+  width: 36px
+  height: 36px
+
+.up-avatar-company-container, .btx-avatar-company-container
+  background-color: #FFFFFF

@@ -1,0 +1,10 @@
+@import '../../mixins/typography'
+
+@mixin caption
+  @include btx-typography-defaults()
+  font-weight: 600
+  font-size: 12px
+  line-height: 18px
+
+.btx-caption
+  @include caption()

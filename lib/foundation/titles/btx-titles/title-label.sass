@@ -1,0 +1,11 @@
+@import '../../../mixins/typography'
+@import './../../common'
+
+@mixin title-label
+  @include up-typography-defaults()
+  font-weight: 600
+  font-size: 16px
+  line-height: 18px
+
+.btx-title-caption
+  @include title-label()

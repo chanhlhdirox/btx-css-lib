@@ -1,0 +1,85 @@
+@import "./../mixins/typography"
+
+.up-pagination
+  @include up-typography-defaults
+  list-style: none
+  display: flex
+  justify-content: center
+  padding: 0
+
+  &.hidden
+    visibility: hidden
+
+  .up-pagination-item
+    font-weight: 400
+    color: var(--up-neutral-900)
+    font-size: 14px
+    padding: 0 4px
+    margin: 0 2px
+    display: flex
+    justify-content: center
+    min-width: 24px
+    height: 24px
+    align-items: center
+    text-align: center
+
+    &:hover
+      color: var(--up-brand-1-600)
+
+    &.active
+      background-color: var(--up-brand-1-50)
+      color: var(--up-brand-1-500)
+
+    &.disabled
+      cursor: not-allowed
+      background: transparent
+
+  .up-pagination-number
+    cursor: pointer
+
+  .up-pagination-navigation-container
+    display: flex
+    width: 100px
+    color: var(--up-brand-1-500)
+    line-height: 18px
+    align-items: center
+
+  .up-pagination-navigation-item
+    width: 43px
+    height: 20px
+
+  .up-pagination-navigation
+    cursor: pointer
+
+  .up-pagination-navigation-icon
+    line-height: 7px
+    cursor: pointer
+    i > div > svg
+      color: var(--up-brand-1-500)
+
+  .up-pagination-navigation
+    font-size: 12px
+    font-weight: 600
+
+  .up-pagination-next-page
+    margin-left: 15px
+
+  .up-pagination-previous-page
+    margin-right: 15px
+    justify-content: end
+
+  button
+    height: auto
+    width: auto
+    border: none
+    background: none
+    text-decoration: none
+    color: var(--up-brand-1-500)
+  .up-pagination-item
+    button
+      color: var(--up-neutral-900)
+      &:hover
+        color: var(--up-brand-1-600)
+      &.active
+        background-color: var(--up-brand-1-50)
+        color: var(--up-brand-1-500)

@@ -1,0 +1,55 @@
+---
+sidebar_position: 5
+---
+
+import { GridPresentation } from '@site/src/components/grid-example';
+
+# Grid system
+
+The grid system has 12 columns, divided equally with a 24px between the columns and rows.
+In order to use it, you have to create a container and add the `btx-layout` class.
+There are 2 breakpoints. Tha large screen (1280px or above) and the medium breakpoint (below 1280px)
+In case you need to separate sections you can use the `btx-cards-container` class
+
+<GridPresentation />
+
+| Large screen classes | Medium screen classes |
+|----------------------|-----------------------|
+| btx-col-1            | btx-col-md-1          |
+| btx-col-2            | btx-col-md-2          |
+| btx-col-3            | btx-col-md-3          |
+| btx-col-4            | btx-col-md-4          |
+| btx-col-5            | btx-col-md-5          |
+| btx-col-6            | btx-col-md-6          |
+| btx-col-7            | btx-col-md-7          |
+| btx-col-8            | btx-col-md-8          |
+| btx-col-9            | btx-col-md-9          |
+| btx-col-10           | btx-col-md-10         |
+| btx-col-11           | btx-col-md-11         |
+| btx-col-12           | btx-col-md-12         |
+
+## Example
+
+```html
+    <div className="btx-layout">
+        <div className="btx-cards-container btx-col-md-12 btx-col-8">
+            <div className="btx-col-md-12 btx-col-8">
+                Card 1
+            </div>
+            <div className="btx-col-md-6 btx-col-4">
+                Card 2
+            </div>
+            <div className="btx-col-md-6 btx-col-4">
+                Card 3
+            </div>
+        </div>
+        <div className="btx-cards-container btx-col-md-12 btx-col-4">
+            <div className="btx-col-md-6 btx-col-4">
+                Card 4
+            </div>
+            <div className="btx-col-md-6 btx-col-4">
+                Card 5
+            </div>
+        </div>
+    </div>
+```

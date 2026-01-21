@@ -1,0 +1,545 @@
+@import "../../lib/mixins/typography"
+
+button:hover
+  cursor: pointer
+
+.up-button
+  @include up-typography-buttons()
+  display: inline-block
+  height: 40px
+  padding: 9px 16px
+  outline: none
+  border: none
+  i
+    vertical-align: middle
+    margin-right: 8px
+  i:last-of-type
+    margin-right: 0px
+  i div
+    display: inline-flex
+  i, i div, i div svg
+    height: 16px
+    width: 16px
+
+  &.disabled
+    @extend .disabled-transparent
+    background-color: var(--up-neutral-400) !important
+    border: none
+    &:hover, &:active
+      background-color: var(--up-neutral-400) !important
+
+  &.disabled-transparent
+    opacity: 0.32
+    cursor: not-allowed
+    color: var(--up-neutral-900)
+    i div[style]
+      color: var(--up-neutral-900) !important
+    &:hover, &:active
+      color: var(--up-neutral-900) !important
+
+  &.disabled-transparent-white
+    opacity: 0.32
+    cursor: not-allowed
+    color: var(--up-white)
+    i div[style]
+      color: var(--up-white) !important
+    &:hover, &:active
+      color: var(--up-white) !important
+
+  &.up-button-primary
+    background-color: var(--up-brand-3-400)
+    color: var(--up-brand-1-800)
+    border: none
+    i div[style]
+      color: var(--up-brand-1-800) !important
+    &:hover
+      background-color: var(--up-brand-3-500)
+    &:active
+      background-color: var(--up-brand-3-300)
+    &:disabled
+      @extend .disabled
+
+  &.up-button-secondary
+    background-color: var(--up-brand-1-700)
+    color: var(--up-white)
+    border: none
+    i div[style]
+      color: var(--up-white) !important
+    &:hover
+      background-color: var(--up-brand-1-800)
+    &:active
+      background-color: var(--up-brand-1-600)
+    &:disabled
+      @extend .disabled
+
+  &.up-button-secondary-danger
+    background-color: var(--up-negative-600)
+    color: var(--up-white)
+    border: none
+    i div[style]
+      color: var(--up-white) !important
+    &:hover
+      background-color: var(--up-negative-700)
+    &:active
+      background-color: var(--up-negative-500)
+    &:disabled
+      @extend .disabled
+
+  &.up-button-secondary-outline
+    background-color: var(--up-white)
+    color: var(--up-brand-1-700)
+    border: 2px solid var(--up-brand-1-700)
+    i div[style]
+      color: var(--up-brand-1-700) !important
+    &:hover
+      border-color: var(--up-brand-1-800)
+      color: var(--up-brand-1-800)
+      background-color: var(--up-white)
+      i div[style]
+        color: var(--up-brand-1-800) !important
+    &:active
+      color: var(--up-brand-1-600)
+      border-color: var(--up-brand-1-600)
+      i div[style]
+        color: var(--up-brand-1-600) !important
+    &:disabled
+      @extend .disabled
+
+  &.up-button-secondary-outline-danger
+    background-color: var(--up-white)
+    color: var(--up-negative-600)
+    border: 2px solid var(--up-negative-600)
+    i div[style]
+      color: var(--up-negative-600) !important
+    &:hover
+      border-color: var(--up-negative-700)
+      color: var(--up-negative-700)
+      background-color: var(--up-white)
+      i div[style]
+        color: var(--up-negative-700) !important
+    &:active
+      color: var(--up-negative-500)
+      border-color: var(--up-negative-500)
+      i div[style]
+        color: var(--up-negative-500) !important
+    &:disabled
+      @extend .disabled
+
+  &.up-button-tertiary
+    background: none
+    border: none
+    color: var(--up-brand-1-700)
+    i div[style]
+      color: var(--up-brand-1-700) !important
+    &:hover
+      color: var(--up-brand-1-800)
+      i div[style]
+        color: var(--up-brand-1-800) !important
+    &:active
+      color: var(--up-brand-1-600)
+      i div[style]
+        color: var(--up-brand-1-600) !important
+    &:disabled
+      @extend .disabled-transparent
+
+  &.up-button-tertiary-danger
+    background: none
+    border: none
+    color: var(--up-negative-600)
+    i div[style]
+      color: var(--up-negative-600) !important
+    &:hover
+      color: var(--up-negative-700)
+      i div[style]
+        color: var(--up-negative-700) !important
+    &:active
+      color: var(--up-negative-500)
+      i div[style]
+        color: var(--up-negative-500) !important
+    &:disabled
+      @extend .disabled-transparent
+      color: var(--up-neutral-900)
+      i div[style]
+        color: var(--up-neutral-900) !important
+
+  &.up-button-rounded, &.btx-button-rounded, &.btx-rounder-danger, &.btx-rounded-secondary, &.btx-rounded-tertiary
+    background-color: var(--up-brand-1-800)
+    border: none
+    border-radius: 30px
+    font-size: 16px
+    font-weight: 600
+    color: var(--up-white)
+    i div[style]
+      color: var(--up-white) !important
+    &:hover
+      background-color: var(--up-brand-2)
+    &:active
+      background-color: var(--up-brand-1-700)
+    &:disabled
+      @extend .disabled
+
+.up-button-dark-theme
+  &.up-button-secondary
+    background-color: var(--up-brand-1-500)
+    &:hover
+      background-color: var(--up-brand-1-600)
+    &:active
+      background-color: var(--up-brand-1-400)
+    &:disabled
+      @extend .disabled-transparent
+      background-color: var(--up-white)
+
+  &.up-button-secondary-danger
+    background-color: var(--up-negative-300)
+    &:hover
+      background-color: var(--up-negative-400)
+    &:active
+      background-color: var(--up-negative-200)
+    &:disabled
+      @extend .disabled-transparent
+      background-color: var(--up-white)
+
+  &.up-button-secondary-outline
+    background-color: transparent
+    color: var(--up-white)
+    border: 2px solid var(--up-white)
+    i div[style]
+      color: var(--up-white) !important
+    &:hover
+      border-color: var(--up-brand-1-200)
+      color: var(--up-brand-1-200)
+      background-color: transparent
+      i div[style]
+        color: var(--up-brand-1-200) !important
+    &:active
+      color: var(--up-white)
+      border-color: var(--up-white)
+      i div[style]
+        color: var(--up-white) !important
+    &:disabled
+      @extend .disabled-transparent
+      background-color: var(--up-white)
+
+  &.up-button-secondary-outline-danger
+    background-color: transparent
+    color: var(--up-negative-200)
+    border: 2px solid var(--up-negative-200)
+    i div[style]
+      color: var(--up-up-negative-200) !important
+    &:hover
+      border-color: var(--up-negative-300)
+      color: var(--up-negative-300)
+      background-color: transparent
+      i div[style]
+        color: var(--up-negative-300) !important
+    &:active
+      color: var(--up-white)
+      border-color: var(--up-negative-50)
+      i div[style]
+        color: var(--up-white) !important
+    &:disabled
+      @extend .disabled-transparent
+      background-color: var(--up-white)
+
+  &.up-button-tertiary
+    background: none
+    border: none
+    color: var(--up-brand-1-50)
+    i div[style]
+      color: var(--up-brand-1-50) !important
+    &:hover
+      color: var(--up-brand-1-200)
+      i div[style]
+        color: var(--up-brand-1-200) !important
+    &:active
+      color: var(--up-white)
+      i div[style]
+        color: var(--up-white) !important
+    &:disabled
+      @extend .disabled-transparent-white
+
+  &.up-button-tertiary-danger
+    background: none
+    border: none
+    color: var(--up-negative-200)
+    i div[style]
+      color: var(--negative-200) !important
+    &:hover
+      color: var(--up-negative-300)
+      i div[style]
+        color: var(--up-negative-300) !important
+    &:active
+      color: var(--up-negative-50)
+      i div[style]
+        color: var(--up-negative-50) !important
+    &:disabled
+      @extend .disabled-transparent-white
+
+.up-button.up-button-fixed, .btx-button-fixed
+  height: 42px
+  min-width: 200px
+  position: relative
+  padding-left: 36px
+  padding-right: 36px
+  i:last-of-type
+    margin-right: 0
+    position: absolute
+    right: 16px
+    top: 13px
+
+.up-button.up-button-fluid, .btx-button-fluid
+  height: 42px
+  width: 100%
+  i:last-of-type
+    margin-right: 0
+
+.up-button-rounded-danger,
+.up-button-primary-danger
+  display: none
+
+.btx-button
+  @include up-typography-buttons()
+  display: inline-block
+  outline: none
+  height: 40px
+  padding: 10px 24px
+  border-radius: 4px
+  font-family: Source Sans Pro
+  font-size: 16px
+  line-height: 16px
+  font-weight: 600
+  border: 2px solid transparent
+  transition: box-shadow 0.3s
+
+  &.has-prefix-icon
+    display: flex
+    align-items: center
+
+.btx-button-primary, .btx-button-primary-danger
+  background-color: var(--btx-primary-600)
+  color: white
+  &:hover
+    background-color: var(--btx-primary-500)
+  &:focus
+    border-color: var(--btx-primary-200)
+    border-radius: 6px
+    position: relative
+    &:before
+      content: " "
+      position: absolute
+      top: 0
+      left: 0
+      right: 0
+      bottom: 0
+      border: 1px solid #FFFFFF
+      border-radius: 4px
+  &:disabled,&.disabled
+    background-color: var(--btx-light-neutral-900)
+    pointer-events: none
+  &:active, &:visited
+    background-color: var(--btx-primary-500)
+    box-shadow: inset 0 4px 0 var(--btx-primary-600)
+    border: none
+    padding: 12px 26px
+.btx-button-primary-danger
+  background-color: var(--btx-danger-900)
+  &:hover
+    background-color: var(--btx-danger-500)
+  &:active, &:visited
+    background-color: var(--btx-danger-500)
+    box-shadow: inset 0 4px 0 var(--btx-danger-600)
+.btx-button-secondary, .btx-button-secondary-danger
+  background: transparent
+  padding: 11px 24px
+  border: 1px solid var(--btx-primary-600)
+  color: var(--btx-primary-600)
+  position: relative
+  &:hover
+    background-color: var(--btx-light-surface-50)
+    border-color: var(--btx-primary-500)
+  &:focus
+    border-color: transparent
+    padding: 10px 23px
+    border: 2px solid var(--btx-primary-200)
+    border-radius: 6px
+    &:before, &:after
+      content: " "
+      position: absolute
+      border-radius: 4px
+      z-index: 1
+      top: 1px
+      left: 1px
+      right: 1px
+      bottom: 1px
+      border: 1px solid var(--btx-primary-600)
+  &:active, &:visited
+    background-color: var(--btx-light-surface-50)
+    border-color: var(--btx-primary-500)
+    box-shadow: inset 0 3px 0 rgba(78, 81, 167, 0.3)
+    &:after, &:before
+      content: none
+  &:disabled,&.disabled
+    border-color: var(--btx-light-neutral-900)
+    background-color: var(--btx-neutral-50)
+    color: var(--btx-light-neutral-900)
+.btx-button-secondary-danger
+  border-color: var(--btx-danger-900)
+  color: var(--btx-danger-900)
+  &:hover
+    border-color: var(--btx-danger-500)
+    color: var(--btx-danger-500)
+    background: transparent
+  &:focus
+    &:before
+      border-color: var(--btx-danger-300)
+    &:after
+      border-color: var(--btx-danger-600)
+  &:active, &:visited
+    border-color: var(--btx-danger-500)
+    box-shadow: inset 0 3px 0 rgba(171, 22, 22, 0.2)
+.btx-button-tertiary
+  background: transparent
+  color: var(--btx-primary-600)
+  &:hover
+    color: var(--btx-primary-500)
+  &:focus
+    border-color: var(--btx-primary-200)
+  &:disabled, &.disabled
+    color: var(--btx-light-neutral-900)
+
+.btx-button-rounded,
+.btx-button-rounded-danger,
+.btx-button-rounded-secondary,
+.btx-button-rounded-secondary-danger,
+.btx-button-rounded-tertiary
+  height: 32px
+  font-weight: 600
+  font-size: 14px
+  line-height: 16px
+  padding: 6px 14px
+  background-color: var(--btx-primary-600)
+  color: white
+  border-radius: 100px
+.btx-button-rounded, .btx-button-rounded-danger
+  &:hover
+    background-color: var(--btx-primary-500)!important
+  &:focus
+    border-color: var(--btx-primary-200)
+    position: relative
+    &:before
+      content: " "
+      position: absolute
+      top: 0
+      left: 0
+      right: 0
+      bottom: 0
+      border: 1px solid #FFFFFF
+      border-radius: 100px
+  &:disabled,&.disabled
+    background-color: var(--btx-light-neutral-900)
+    pointer-events: none
+  &:active, &:visited
+    background-color: var(--btx-primary-500)
+    box-shadow: inset 0 4px 0 var(--btx-primary-600)
+    border: none
+    padding: 8px 16px
+.btx-button-rounded-secondary, .btx-button-rounded-secondary-danger
+  background-color: transparent
+  color: var(--btx-primary)
+  border: 1px solid var(--btx-primary)
+  padding: 7px 15px
+  &:hover
+    background-color: var(--btx-light-surface-50)
+  &:focus
+    border: 2px solid var(btx-primary-300) !important
+    position: relative
+    &:before
+      content: " "
+      position: absolute
+      border-radius: 100px
+      z-index: 1
+      top: 1px
+      left: 1px
+      right: 1px
+      bottom: 1px
+      border: 1px solid var(--btx-primary-600)
+  &:disabled, &.disabled
+    border-color: var(--btx-light-neutral-900)
+    background-color: var(--btx-neutral-50)
+    color: var(--btx-light-neutral-900)
+    pointer-events: none
+  &:active, &:visited
+    background-color: var(--btx-light-surface-50)
+    box-shadow: inset 0 3px 0 rgba(78, 81, 167, 0.3)
+    &:before
+      content: none
+.btx-button-rounded-secondary-danger
+  color: var(--btx-danger-900)
+  border-color: var(--btx-danger-900)
+  &:hover
+    background-color: transparent !important
+    color: var(--btx-danger-500)
+    border-color: var(--btx-danger-500)
+  &:focus
+    border-color: var(--btx-danger-300)
+    &:before
+      border-color: var(--btx-danger-600)
+  &:active, &:visited
+    background-color: var(--btx-danger-500)
+    box-shadow: inset 0 3px 0 rgba(171, 22, 22, 0.2)
+
+.btx-button-rounded-danger
+  background-color: var(--btx-danger-900)
+  &:hover
+    background-color: var(--btx-danger-500)!important
+  &:active, &:visited
+    background-color: var(--btx-primary-500)
+    box-shadow: inset 0 2px 0 rgba(171, 22, 22, 0.5)
+
+.btx-button-rounded-tertiary
+  background-color: transparent !important
+  color: var(--btx-primary-600)
+  border: 2px solid transparent
+  padding: 7px 15px
+  &:hover
+    color: var(--btx-primary-500)
+  &:focus
+    border: 2px solid var(--btx-primary-200)
+  &:disabled, &.disabled
+    color: var(--btx-light-neutral-900)
+
+.btx-button-large
+  height: 48px
+  padding: 12px 32px
+  font-size: 18px
+  line-height: 20px
+  &:active, &:visited
+    padding: 14px 34px
+  &.btx-button-secondary,
+  &.btx-button-secondary-danger
+    &:active, &:visited, &:focus
+      padding: 12px 31px
+  &.btx-button-tertiary
+    &:focus
+      padding: 12px 32px
+
+.btx-button-small
+  height: 32px
+  padding: 6px 14px
+  font-size: 14px
+  line-height: 16px
+  &:active, &:visited
+    padding: 8px 16px
+  &.btx-button-secondary,
+  &.btx-button-secondary-danger
+    &:active, &:visited, &:focus
+      padding: 6px 13px
+  &.btx-button-tertiary
+    &:focus
+      padding: 6px 14px
+
+.btx-button-icon-placeholder
+  display: flex
+  width: 24px
+  height: 24px
+

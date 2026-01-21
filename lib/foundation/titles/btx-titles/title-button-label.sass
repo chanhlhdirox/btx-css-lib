@@ -1,0 +1,29 @@
+@import '../../../mixins/typography'
+@import './../../common'
+
+@mixin title-button-label-small
+  @include btx-typography-defaults()
+  font-weight: 600
+  font-size: 14px
+  line-height: 16px
+
+@mixin title-button-label-default
+  @include btx-typography-defaults()
+  font-weight: 600
+  font-size: 16px
+  line-height: 16px
+
+@mixin title-button-label-large
+  @include btx-typography-defaults()
+  font-weight: 600
+  font-size: 18px
+  line-height: 20px
+
+.btx-title-button-label-small
+  @include title-button-label-small()
+
+.btx-title-button-label-default
+  @include title-button-label-default()
+
+.btx-title-button-label-large
+  @include title-button-label-large()

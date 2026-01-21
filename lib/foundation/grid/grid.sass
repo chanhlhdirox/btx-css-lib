@@ -1,0 +1,158 @@
+@import '../common'
+
+.btx-layout,
+.btx-cards-container
+  display: grid
+  gap: 24px
+
+.btx-layout
+  grid-template-columns: repeat(12, 1fr)
+
+.btx-cards-container
+  height: fit-content
+
+  &.btx-col-12
+    grid-template-columns: repeat(12, 1fr)
+
+  &.btx-col-11
+    grid-template-columns: repeat(11, 1fr)
+
+  &.btx-col-10
+    grid-template-columns: repeat(10, 1fr)
+
+  &.btx-col-9
+    grid-template-columns: repeat(9, 1fr)
+
+  &.btx-col-8
+    grid-template-columns: repeat(8, 1fr)
+
+  &.btx-col-7
+    grid-template-columns: repeat(7, 1fr)
+
+  &.btx-col-6
+    grid-template-columns: repeat(6, 1fr)
+
+  &.btx-col-5
+    grid-template-columns: repeat(5, 1fr)
+
+  &.btx-col-4
+    grid-template-columns: repeat(4, 1fr)
+
+  &.btx-col-3
+    grid-template-columns: repeat(3, 1fr)
+
+  &.btx-col-2
+    grid-template-columns: repeat(2, 1fr)
+
+  &.btx-col-1
+    grid-template-columns: repeat(1, 1fr)
+
+.btx-col-12
+  grid-column: span 12
+
+.btx-col-11
+  grid-column: span 11
+
+.btx-col-10
+  grid-column: span 10
+
+.btx-col-9
+  grid-column: span 9
+
+.btx-col-8
+  grid-column: span 8
+
+.btx-col-7
+  grid-column: span 7
+
+.btx-col-6
+  grid-column: span 6
+
+.btx-col-5
+  grid-column: span 5
+
+.btx-col-4
+  grid-column: span 4
+
+.btx-col-3
+  grid-column: span 3
+
+.btx-col-2
+  grid-column: span 2
+
+.btx-col-1
+  grid-column: span 1
+
+@media screen and (max-width: $btx-large-screen - 1)
+  .btx-col-md-12
+    grid-column: span 12
+
+  .btx-col-md-11
+    grid-column: span 11
+
+  .btx-col-md-10
+    grid-column: span 10
+
+  .btx-col-md-9
+    grid-column: span 9
+
+  .btx-col-md-8
+    grid-column: span 8
+
+  .btx-col-md-7
+    grid-column: span 7
+
+  .btx-col-md-6
+    grid-column: span 6
+
+  .btx-col-md-5
+    grid-column: span 5
+
+  .btx-col-md-4
+    grid-column: span 4
+
+  .btx-col-md-3
+    grid-column: span 3
+
+  .btx-col-md-2
+    grid-column: span 2
+
+  .btx-col-md-1
+    grid-column: span 1
+
+  .btx-cards-container
+    &.btx-col-md-12
+      grid-template-columns: repeat(12, 1fr)
+
+    &.btx-col-md-11
+      grid-template-columns: repeat(11, 1fr)
+
+    &.btx-col-md-10
+      grid-template-columns: repeat(10, 1fr)
+
+    &.btx-col-md-9
+      grid-template-columns: repeat(9, 1fr)
+
+    &.btx-col-md-8
+      grid-template-columns: repeat(8, 1fr)
+
+    &.btx-col-md-7
+      grid-template-columns: repeat(7, 1fr)
+
+    &.btx-col-md-6
+      grid-template-columns: repeat(6, 1fr)
+
+    &.btx-col-md-5
+      grid-template-columns: repeat(5, 1fr)
+
+    &.btx-col-md-4
+      grid-template-columns: repeat(4, 1fr)
+
+    &.btx-col-md-3
+      grid-template-columns: repeat(3, 1fr)
+
+    &.btx-col-md-2
+      grid-template-columns: repeat(2, 1fr)
+
+    &.btx-col-md-1
+      grid-template-columns: repeat(1, 1fr)

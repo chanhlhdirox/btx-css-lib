@@ -1,0 +1,129 @@
+@import "../mixins/typography"
+
+.up-tabs
+  display: flex
+  flex-direction: row
+  min-height: 40px
+  margin: 0
+  width: 100%
+  color: var(--up-neutral-700)
+  background-color: transparent
+
+  &.with-border
+    border-bottom: 1px solid var(--up-neutral-400)
+
+  .up-tabs-left, .up-tabs-right
+    display: flex
+    flex-direction: row
+    align-items: center
+
+  .up-tabs-left
+    flex: 1
+
+  &.up-tabs-position-right
+    .up-tabs-left
+      flex-flow: row-reverse
+
+  .up-tab
+    @include up-typography-tabs
+    line-height: 24px
+    display: flex
+    align-items: center
+    justify-content: center
+    flex-shrink: 0
+    margin-right: 32px
+    cursor: pointer
+
+    .up-tab-lock-icon
+      display: inline-flex
+      margin-left: 10px
+      height: 14px
+      width: 14px
+
+    &:hover
+      color: var(--up-brand-1)
+
+    &:last-of-type
+      margin-right: 0
+
+    &.tab-disabled, &.tab-grayed-out
+      color: var(--up-neutral-700)
+
+    &.tab-disabled
+      cursor: not-allowed
+
+    &.with-separator
+      position: relative
+      margin-right: 64px
+
+      &:before
+        content: ""
+        display: block
+        position: absolute
+        right: -32px
+        background-color: var(--up-neutral-500)
+        height: 16px
+        width: 1px
+        cursor: default
+        pointer-events: none
+
+    &.up-active
+      position: relative
+      color: var(--up-brand-1)
+
+      &:after
+        content: ""
+        display: block
+        position: absolute
+        bottom: -8px
+        height: 2px
+        left: 0
+        right: 0
+        background: var(--up-brand-1)
+
+
+.btx-tabs-container
+  display: flex
+  flex-direction: row
+  gap: 12px
+  align-items: flex-end
+  justify-content: flex-start
+  align-self: stretch
+  flex-shrink: 0
+  position: relative
+
+  &.page-tab
+    background: var(--btx-light-surface)
+
+.btx-tab
+  padding: 8px 24px 8px 24px
+  display: flex
+  flex-direction: row
+  gap: 12px
+  align-items: flex-start
+  justify-content: flex-start
+  flex-shrink: 0
+  height: 35px
+  position: relative
+  font-size: 14px
+  font-weight: 600
+  line-height: 20px
+  border: none
+  background: none
+
+  &.btx-active-tab
+    box-shadow: inset 0px -2px 0px 0px rgba(64, 142, 227, 1)
+
+  .btx-tab-label
+    color: #424242
+    text-align: center
+    position: relative
+
+  .btx-tab-badge
+    @include title-label()
+    font-weight: 600
+    font-size: 16px
+    line-height: 22px
+    padding: 0 8px
+    border-radius: 24px
+    background: #E9EAF4

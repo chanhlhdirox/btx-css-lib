@@ -1,0 +1,81 @@
+@import "./../mixins/typography"
+@import "./../foundation/paragraphs/paragraph-XS"
+@import "./../foundation/paragraphs/paragraph-S"
+
+.up-form-field-label
+  white-space: normal
+  @include up-paragraph-XS()
+  &.focused, &.focused label
+    color: var(--up-inputLabelFocus) !important
+  &.default, &.default label
+    @include up-typography-label-light()
+    @include up-paragraph-XS()
+    line-height: 21px
+    color: var(--up-neutral-700)
+
+  &.readonly, &.readonly label
+    @include up-typography-label-light()
+    @include up-paragraph-XS()
+    color: var(--up-neutral-700)
+
+
+.up-custom-label-new, .up-label-new
+  @include up-typography-label-bold()
+  @include up-paragraph-S()
+  padding: 2px 8px
+  background-color: var(--up-brand-3-400)
+  color: var(--up-brand-1-800)
+  p
+    color: var(--up-brand-1-800)
+
+.up-custom-label-updated, .up-label-updated
+  @extend .up-custom-label-new
+  background-color: var(--up-brand-1-500)
+  color: var(--up-white)
+  p
+    color: var(--up-white)
+
+.up-custom-label-error, .up-label-error
+  @include up-typography-label-light
+  @include up-paragraph-S()
+  padding: 2px 8px
+  background-color: var(--up-negative-50)
+  color: var(--up-negative-900)
+  p
+    color: var(--up-negative-900)
+
+.up-custom-label-warning, .up-label-warning
+  @extend .up-custom-label-error
+  background-color: var(--up-warning-50)
+  color: var(--up-warning-900)
+  p
+    color: var(--up-warning-900)
+
+.up-custom-label-positive, .up-label-positive
+  @extend .up-custom-label-error
+  background-color: var(--up-positive-50)
+  color: var(--up-positive-900)
+  p
+    color: var(--up-positive-900)
+
+.up-custom-label-generic, .up-label-generic
+  @extend .up-custom-label-error
+  background-color: var(--up-brand-1-50)
+  color: var(--up-brand-1-700)
+  p
+    color: var(--up-brand-1-700)
+
+.up-custom-label-neutral, .up-label-neutral
+  @extend .up-custom-label-error
+  background-color: var(--up-neutral-200)
+  color: var(--up-neutral-900)
+  p
+    color: var(--up-neutral-900)
+
+.up-custom-label-default, .up-label-default
+  @include up-typography-label-light
+  @include up-paragraph-S()
+  line-height: 21px
+  color: var(--up-neutral-700)
+  p
+    color: var(--up-neutral-700)

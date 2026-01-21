@@ -1,0 +1,99 @@
+@import "./../foundation/paragraphs/btx-paragraphs/paragraph-S"
+
+.btx-app-launcher-backdrop
+  width: 100%
+  height: 100%
+  max-width: 100vw
+  max-height: 100vh
+  background: var(--btx-app-launcher-backdrop)
+
+.btx-app-launcher
+  display: inline-flex
+  width: 100%
+  height: 800px
+  padding: 96px 24px 24px 24px
+  flex-direction: column
+  align-items: center
+  gap: 24px
+  flex-shrink: 0
+  .btx-app-launcher-search-container
+    display: flex
+    align-items: center
+    justify-content: center
+    width: 100%
+    input, .btx-app-launcher-search
+      width: 400px
+      max-width: 100%
+      border: 0
+      border-radius: 8px
+  .btx-app-launcher-filters
+    width: 100%
+    display: flex
+    flex-direction: row
+    align-items: center
+    justify-content: center
+    flex-wrap: wrap
+    gap: 8px
+    .btx-app-launcher-filter
+      @include btx-paragraph-S()
+      color: var(--btx-primary)
+      padding: 8px 16px
+      border-radius: 100px
+      background: #FFFFFF
+      cursor: pointer
+      border: 0
+      outline: none
+      text-decoration: none
+      &.active
+        background-color: var(--btx-primary)
+        color: #FFFFFF
+        font-weight: 600
+  .btx-app-launcher-apps
+    display: flex
+    width: 100%
+    max-width: 1020px
+    align-items: flex-start
+    flex-wrap: wrap
+    gap: 24px
+    .btx-app-launcher-app
+      width: 150px
+      height: 150px
+      flex-shrink: 0
+      border-radius: 8px
+      background-color: #FFFFFF
+      display: flex
+      flex-direction: column
+      justify-content: center
+      border: 0
+      outline: none
+      text-decoration: none
+      .btx-app-launcher-app-icon
+        width: 56px
+        height: 56px
+        border-radius: 56px
+        background: var(--btx-app-launcher-icon-background)
+        display: flex
+        align-items: center
+        justify-content: center
+        margin: 0 auto
+        svg,img,i
+          max-width: 36px
+          max-height: 36px
+      .btx-app-launcher-app-title
+        @include btx-paragraph-S()
+        font-weight: 700
+        width: 100%
+        text-align: center
+        margin-top: 8px
+        line-height: 20px
+      .btx-app-launcher-app-label
+        @include btx-paragraph-S()
+        width: 100%
+        text-align: center
+        color: var(--btx-primary)
+      .btx-app-launcher-app-title, .btx-app-launcher-app-label
+        overflow: hidden
+        text-overflow: ellipsis
+        white-space: nowrap
+        text-decoration: none
+        padding: 0 18px

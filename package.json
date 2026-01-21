@@ -1,0 +1,23 @@
+{
+  "name": "btx-css-lib",
+  "version": "1.0.44",
+  "private": true,
+  "description": "",
+  "sasss": "lib/index.sass",
+  "main": "bundle/index.css",
+  "files": [
+    "lib/**/*.sass",
+    "lib/icons/"
+  ],
+  "scripts": {
+    "build": "mkdir -p bundle && sass ./lib/index.sass ./bundle/index.css && postcss ./bundle/index.css --replace --use autoprefixer --no-map && postcss ./bundle/index.css -o ./bundle/index.css --use cssnano --no-map"
+  },
+  "author": "",
+  "devDependencies": {
+    "autoprefixer": "^10.4.13",
+    "cssnano": "^5.1.15",
+    "postcss": "^8.4.21",
+    "postcss-cli": "^10.1.0",
+    "sass": "^1.58.3"
+  }
+}

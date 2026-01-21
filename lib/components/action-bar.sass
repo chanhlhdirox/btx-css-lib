@@ -1,0 +1,103 @@
+@import "../mixins/typography"
+
+.up-action-bar
+  @include up-typography-buttons
+  display: flex
+  min-height: 50px
+  color: white
+  background: var(--up-brand-1-700)
+  border-bottom: 2px solid var(--up-brand-1-900)
+
+  .action-bar-content
+    display: flex
+    flex-wrap: wrap
+    width: 100%
+    .action-highlighted + .up-action-bar-action:before
+      background-color: transparent
+    .up-action-bar-action:first-child:before
+      background-color: transparent
+
+  .bar-loading
+    opacity: 0.2
+
+  .spinner-container
+    position: absolute
+    align-self: center
+    left: 50%
+
+.up-action-bar-action
+  display: inline-flex
+  position: relative
+  align-items: center
+  height: 50px
+  max-height: 50px
+  padding: 0 16px
+  cursor: pointer
+  &::before
+    content: ''
+    display: block
+    position: absolute
+    left: 0
+    width: 1px
+    height: 16px
+    background: var(--up-brand-1-500)
+
+  &:hover
+    color: var(--up-brand-1-200)
+
+  &.action-disabled
+    color: var(--up-white)
+    opacity: 0.32
+    cursor: not-allowed
+
+  &.action-highlighted
+    background: var(--up-brand-1-500)
+
+  .up-action-bar-prefix-icon
+    width: 24px
+    height: 24px
+    margin-right: 8px
+
+  .up-action-bar-suffix-icon
+    width: 24px
+    height: 24px
+    margin-left: 4px
+
+.up-action-bar-right
+  display: flex
+  flex-wrap: wrap
+  margin-left: auto
+
+.btx-action-bar
+  @include btx-typography-buttons
+  display: flex
+  min-height: 50px
+  color: var(--btx-primary)
+
+  .action-bar-content
+    display: flex
+    flex-wrap: wrap
+    width: 100%
+
+.btx-action-bar-action
+  display: inline-flex
+  position: relative
+  align-items: center
+  height: 50px
+  max-height: 50px
+  cursor: pointer
+
+  &.action-disabled
+    opacity: 0.32
+    cursor: not-allowed
+
+  .btx-action-bar-prefix-icon,
+  .btx-action-bar-suffix-icon
+    width: 16px
+    height: 16px
+
+  .btx-action-bar-prefix-icon
+    margin-right: calc(2*var(--up-spacing-base-unit))
+
+  .btx-action-bar-suffix-icon
+    margin-left: calc(2*var(--up-spacing-base-unit))

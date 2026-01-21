@@ -1,0 +1,242 @@
+---
+sidebar_position: 19
+---
+
+# User flyout
+
+It's used to see logged-in user's data and to switch between spaces.
+
+## Account info
+
+<div className="component-presenter" style={{width: "400px"}}>
+    <div className="btx-user-flyout-container">
+        <div className="up-margin-top-6 up-margin-right-6 up-margin-bottom-3 up-margin-left-6 up-padding-2 btx-user-flyout-account">
+            <div className="btx-avatar-user-default">
+                <p>JD</p>
+            </div>
+            <div className="up-margin-bottom-2 up-padding-top-2">
+                <div className="up-title-XS">The Four Cubes Antwerp</div>
+            </div>
+            <div className="up-margin-bottom-2">
+                <p className="btx-paragraph-S btx-paragraph-regular">jane.smith@smithaccountants.com</p>
+            </div>
+            <button type="button" className="btx-button btx-button-secondary btx-full-width-button">Manage account</button>
+        </div>
+        <div className="btx-user-flyout-separator"></div>
+        <div className="up-margin-top-3 up-margin-right-6 up-margin-bottom-3 up-margin-left-6 up-padding-2 btx-user-flyout-space">
+            <div className="up-padding-top-3 up-padding-right-0 up-padding-bottom-3 up-padding-left-0 btx-user-flyout-space-item">
+                <div className="btx-user-flyout-space-logo-container">
+                    <div className="btx-avatar-user-large"></div>
+                </div>
+                <div className="up-margin-left-3">
+                    <div className="up-margin-bottom-2">
+                        <div className="up-title-XS">The Four Cubes Hamburg</div>
+                    </div>
+                    <div className="up-margin-bottom-2">
+                        <p className="btx-paragraph-S btx-paragraph-regular">6239032777 | By Banqup</p>
+                    </div>
+                </div>
+                <div className="btx-user-flyout-space-active-item-check-sign"></div>
+            </div>
+            <button type="button" className="btx-button btx-button-primary btx-full-width-button">Manage space</button>
+        </div>
+        <div className="up-margin-top-2 up-margin-bottom-2">
+            <button type="button" className="btx-button btx-button-tertiary has-prefix-icon">
+                <div className="up-padding-right-2 btx-button-icon-placeholder">
+                    <svg viewBox="0 0 17 16" fill="none" xmlns="http://www.w3.org/2000/svg" width="24px" height="24px">
+                        <path fill-rule="evenodd" clip-rule="evenodd" d="M9.833 4.333a1 1 0 1 0-2 0v2.334h-3a1 1 0 0 0 0 2h3v3a1 1 0 0 0 2 0v-3h2.334a1 1 0 1 0 0-2H9.833V4.333Z" fill="currentColor"></path>
+                    </svg>
+                </div>
+                Create space
+            </button>
+        </div>
+        <div className="btx-user-flyout-separator"></div>
+        <div className="up-margin-top-2 up-margin-bottom-2">
+            <button type="button" className="btx-button btx-button-tertiary has-prefix-icon">
+                <div className="up-padding-right-2 btx-button-icon-placeholder">
+                    <svg viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" width="24px" height="24px">
+                        <path fill-rule="evenodd" clip-rule="evenodd" d="M9.333 2.917a.75.75 0 1 1 0 1.5H5.667a.25.25 0 0 0-.25.25v6.666c0 .138.112.25.25.25h3.666a.75.75 0 0 1 0 1.5H5.667a1.75 1.75 0 0 1-1.75-1.75V4.667c0-.967.783-1.75 1.75-1.75h3.666Zm-1 4.333a.75.75 0 0 0 0 1.5h3.856l-.72.72a.75.75 0 0 0 1.061 1.06l1.991-1.99a.748.748 0 0 0 0-1.08l-1.99-1.99a.75.75 0 1 0-1.061 1.06l.72.72H8.332Z" fill="currentColor"></path>
+                    </svg>
+                </div>
+                Sign out
+            </button>
+        </div>
+    </div>
+</div>
+
+```html
+<div class="btx-user-flyout-container">
+    <div class="up-margin-top-6 up-margin-right-6 up-margin-bottom-3 up-margin-left-6 up-padding-2 btx-user-flyout-account">
+        <div class="btx-avatar-user-default">
+            <p>JD</p>
+        </div>
+        <div class="up-margin-bottom-2 up-padding-top-2">
+            <div class="up-title-XS">The Four Cubes Antwerp</div>
+        </div>
+        <div class="up-margin-bottom-2">
+            <p class="btx-paragraph-S btx-paragraph-regular">jane.smith@smithaccountants.com</p>
+        </div>
+        <button type="button" class="btx-button btx-button-secondary btx-full-width-button">Manage account</button>
+    </div>
+    <div class="btx-user-flyout-separator"></div>
+    <div class="up-margin-top-3 up-margin-right-6 up-margin-bottom-3 up-margin-left-6 up-padding-2 btx-user-flyout-space">
+        <div class="up-padding-top-3 up-padding-right-0 up-padding-bottom-3 up-padding-left-0 btx-user-flyout-space-item">
+            <div class="btx-user-flyout-space-logo-container">
+                <div class="btx-avatar-user-large"></div>
+            </div>
+            <div class="up-margin-left-3">
+                <div class="up-margin-bottom-2">
+                    <div class="up-title-XS">The Four Cubes Hamburg</div>
+                </div>
+                <div class="up-margin-bottom-2">
+                    <p class="btx-paragraph-S btx-paragraph-regular">6239032777 | By Banqup</p>
+                </div>
+            </div>
+            <div class="btx-user-flyout-space-active-item-check-sign"></div>
+        </div>
+        <button type="button" class="btx-button btx-button-primary btx-full-width-button">Manage space</button>
+    </div>
+    <div class="up-margin-top-2 up-margin-bottom-2">
+        <button type="button" class="btx-button btx-button-tertiary has-prefix-icon">
+            <div class="up-padding-right-2 btx-button-icon-placeholder">
+            </div>
+            Create space
+        </button>
+    </div>
+    <div class="btx-user-flyout-separator"></div>
+    <div class="up-margin-top-2 up-margin-bottom-2">
+            <button type="button" class="btx-button btx-button-tertiary has-prefix-icon">
+                <div class="up-padding-right-2 btx-button-icon-placeholder">
+                </div>
+                Sign out
+            </button>
+        </div>
+</div>
+```
+
+## Space switcher
+
+<div className="component-presenter" style={{width: "400px"}}>
+    <div className="btx-user-flyout-container">
+        <div className="up-margin-top-2 up-margin-bottom-2">
+            <button type="button" className="btx-button btx-button-tertiary has-prefix-icon">
+                <div className="up-padding-right-2 btx-button-icon-placeholder">
+                    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" width="24px" height="24px">
+                        <path fill-rule="evenodd" clip-rule="evenodd" d="M13.293 18.435a1 1 0 0 0 1.414-1.414l-4.95-4.95 4.95-4.95a1 1 0 1 0-1.414-1.414l-5.657 5.657a1 1 0 0 0 0 1.414l5.657 5.657Z" fill="currentColor"></path>
+                    </svg>
+                </div>
+                Switch space
+            </button>
+        </div>
+        <div className="btx-user-flyout-separator"></div>
+        <div className="btx-user-flyout-space-items">
+            <div className="up-padding-top-3 up-padding-right-6 up-padding-bottom-3 up-padding-left-6 btx-user-flyout-list-item btx-user-flyout-space-item btx-user-flyout-space-active-item">
+                <div className="btx-user-flyout-space-logo-container">
+                    <div className="btx-avatar-user-large"></div>
+                </div>
+                <div className="up-margin-left-3">
+                    <div className="up-margin-bottom-2">
+                        <div className="up-title-XS">The Four Cubes Antwerp</div>
+                    </div>
+                    <div className="up-margin-bottom-2">
+                        <p className="btx-paragraph-S btx-paragraph-regular">6239032777 | By Banqup</p>
+                    </div>
+                </div>
+                <div className="btx-user-flyout-space-active-item-check-sign">
+                    <svg viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" width="24px" height="24px">
+                        <path fill-rule="evenodd" clip-rule="evenodd" d="M13.138 4.195c.26.26.26.683 0 .943l-5.333 5.333a.667.667 0 0 1-.943 0l-2-2a.667.667 0 1 1 .943-.942l1.528 1.528 4.862-4.862c.26-.26.683-.26.943 0Z" fill="currentColor"></path>
+                    </svg>
+                </div>
+            </div>
+            <div className="up-padding-top-3 up-padding-right-6 up-padding-bottom-3 up-padding-left-6 btx-user-flyout-list-item btx-user-flyout-space-item">
+                <div className="btx-user-flyout-space-logo-container">
+                    <div className="btx-avatar-user-large"></div>
+                </div>
+                <div className="up-margin-left-3">
+                    <div className="up-margin-bottom-2">
+                        <div className="up-title-XS">The Four Cubes Hamburg</div>
+                    </div>
+                    <div className="up-margin-bottom-2">
+                        <p className="btx-paragraph-S btx-paragraph-regular">6239032778 | By Banqup</p>
+                    </div>
+                </div>
+                <div className="btx-user-flyout-space-active-item-check-sign"></div>
+            </div>
+            <div className="up-padding-top-3 up-padding-right-6 up-padding-bottom-3 up-padding-left-6 btx-user-flyout-list-item btx-user-flyout-space-item">
+                <div className="btx-user-flyout-space-logo-container">
+                    <div className="btx-avatar-user-large"></div>
+                </div>
+                <div className="up-margin-left-3">
+                    <div className="up-margin-bottom-2">
+                        <div className="up-title-XS">Smith Accountants</div>
+                    </div>
+                    <div className="up-margin-bottom-2">
+                        <p className="btx-paragraph-S btx-paragraph-regular">6239032779 | By Banqup</p>
+                    </div>
+                </div>
+                <div className="btx-user-flyout-space-active-item-check-sign"></div>
+            </div>
+        </div>
+        <div className="btx-user-flyout-separator"></div>
+        <div className="up-margin-top-2 up-margin-bottom-2">
+            <button type="button" className="btx-button btx-button-tertiary has-prefix-icon">
+                <div className="up-padding-right-2 btx-button-icon-placeholder">
+                    <svg viewBox="0 0 17 16" fill="none" xmlns="http://www.w3.org/2000/svg" width="24px" height="24px">
+                        <path fill-rule="evenodd" clip-rule="evenodd" d="M9.833 4.333a1 1 0 1 0-2 0v2.334h-3a1 1 0 0 0 0 2h3v3a1 1 0 0 0 2 0v-3h2.334a1 1 0 1 0 0-2H9.833V4.333Z" fill="currentColor"></path>
+                    </svg>
+                </div>
+                Create space
+            </button>
+        </div>
+    </div>
+</div>
+
+```html
+<div class="btx-user-flyout-container">
+    <div class="up-margin-top-2 up-margin-bottom-2">
+        <button type="button" class="btx-button btx-button-tertiary has-prefix-icon">
+            <div class="up-padding-right-2 btx-button-icon-placeholder">
+            </div>
+            Switch space
+        </button>
+    </div>
+    <div class="btx-user-flyout-separator"></div>
+    <div class="btx-user-flyout-space-items">
+        <div class="up-padding-top-3 up-padding-right-6 up-padding-bottom-3 up-padding-left-6 btx-user-flyout-list-item btx-user-flyout-space-item btx-user-flyout-space-active-item">
+            <div class="btx-user-flyout-space-logo-container">
+                <div class="btx-avatar-user-large"></div>
+            </div>
+            <div class="up-margin-left-3">
+                <div class="up-margin-bottom-2">
+                    <div class="up-title-XS">The Four Cubes Antwerp</div>
+                </div>
+                <div class="up-margin-bottom-2">
+                    <p class="btx-paragraph-S btx-paragraph-regular">6239032777 | By Banqup</p>
+                </div>
+            </div>
+            <div class="btx-user-flyout-space-active-item-check-sign"></div>
+        </div>
+        <div class="up-padding-top-3 up-padding-right-6 up-padding-bottom-3 up-padding-left-6 btx-user-flyout-list-item btx-user-flyout-space-item">
+            <div class="btx-user-flyout-space-logo-container">
+                <div class="btx-avatar-user-large"></div>
+            </div>
+            <div class="up-margin-left-3">
+                <div class="up-margin-bottom-2">
+                    <div class="up-title-XS">Smith Accountants</div>
+                </div>
+                <div class="up-margin-bottom-2">
+                    <p class="btx-paragraph-S btx-paragraph-regular">6239032779 | By Banqup</p>
+                </div>
+            </div>
+            <div class="btx-user-flyout-space-active-item-check-sign"></div>
+        </div>
+    </div>
+    <div class="btx-user-flyout-separator"></div>
+    <div class="up-margin-top-2 up-margin-bottom-2">
+        <button type="button" class="btx-button btx-button-tertiary has-prefix-icon">
+            <div class="up-padding-right-2 btx-button-icon-placeholder"></div>
+            Create space
+        </button>
+    </div>
+</div>
+```
